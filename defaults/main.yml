@@ -1,0 +1,8 @@
+---
+# defaults file for jenkins
+
+java_package: java-17-amazon-corretto
+
+jenkins_service: jenkins
+
+jenkins_port: 8080

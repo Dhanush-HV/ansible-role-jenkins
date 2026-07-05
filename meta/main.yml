@@ -1,0 +1,22 @@
+---
+galaxy_info:
+  role_name: jenkin
+  author: Dhanush HV
+  description: Install and configure Jenkins on Amazon Linux
+  company: Personal Project
+  license: MIT
+
+  min_ansible_version: "2.15"
+
+  platforms:
+    - name: EL
+      versions:
+        - all
+
+  galaxy_tags:
+    - jenkins
+    - ci
+    - devops
+    - automation
+
+dependencies: []

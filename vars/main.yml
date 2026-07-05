@@ -1,0 +1,6 @@
+---
+# vars file for jenkins
+
+jenkins_repo: https://pkg.jenkins.io/redhat-stable/jenkins.repo
+
+jenkins_gpg_key: https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key

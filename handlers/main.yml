@@ -1,0 +1,9 @@
+---
+# handlers file for jenkins
+
+- name: Restart Jenkins
+  service:
+    name: "{{ jenkins_service }}"
+    state: restarted
+
+
